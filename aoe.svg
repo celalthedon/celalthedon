@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="214" viewBox="0 0 340 214" role="img" aria-labelledby="title desc">
+  <title id="title">AOE-AZ</title>
+  <desc id="desc">I study how rubric evidence can help teachers find grading errors in written answers in Azerbaijani. 30,000 AZN research grant. UNEC · Project in progress</desc>
+  <rect width="340" height="214" rx="9" fill="#202332"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f2f4fa">
+    <text x="18" y="33" font-weight="bold" font-size="22" fill="#ff708e">AOE-AZ</text>
+    <g font-size="18">
+      <text x="18" y="64">I study how rubric evidence</text>
+      <text x="18" y="86">can help teachers find grading</text>
+      <text x="18" y="108">errors in written answers</text>
+      <text x="18" y="130">in Azerbaijani.</text>
+    </g>
+    <path d="M18 148H322" stroke="#3b4053"/>
+    <text x="18" y="174" font-weight="bold" font-size="18">30,000 AZN research grant</text>
+    <circle cx="23" cy="195" r="5" fill="#80baff"/>
+    <text x="36" y="200" font-size="16" fill="#c6cee0">UNEC · Project in progress</text>
+  </g>
+</svg>
