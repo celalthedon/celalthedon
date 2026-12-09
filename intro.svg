@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="102" viewBox="0 0 900 102" role="img" aria-labelledby="title">
+  <title id="title">Celal İbrahimli · AI Engineer · Computer Vision and Robotics</title>
+  <style>
+    text { fill: #c33259; font-family: 'DejaVu Sans Mono', monospace; text-anchor: middle }
+    @media (prefers-color-scheme: dark) { text { fill: #ff6386 } }
+  </style>
+  <text x="450" y="39" font-size="34" font-weight="bold">Celal İbrahimli</text>
+  <text x="450" y="84" font-size="24">AI Engineer · Computer Vision &amp; Robotics</text>
+</svg>
