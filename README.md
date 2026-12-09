@@ -1,125 +1,37 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&text=Hello%20World%20👋,%20I'm%20Celal%20Ibrahimli&fontSize=35&fontAlignY=75&color=gradient" />
-
-<h3 align="center">AI Engineer | Machine Learning | Deep Learning | Computer Vision</h3>
+<p align="center">
+  <img src="./intro.svg" width="100%" alt="Celal İbrahimli · AI Engineer · Computer Vision &amp; Robotics">
+</p>
 
 <p align="center">
-Passionate about building intelligent systems and solving real-world problems with Machine Learning and AI.
+  <a href="https://www.linkedin.com/in/celal-ibrahimli-b7a47227b/"><img src="https://img.shields.io/badge/LinkedIn-202332?style=for-the-badge&amp;labelColor=202332&amp;logo=linkedin&amp;logoColor=ff708e" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0004-4785-289X"><img src="https://img.shields.io/badge/ORCID-202332?style=for-the-badge&amp;logo=orcid&amp;logoColor=ff708e" alt="ORCID"></a>
+  <a href="https://huggingface.co/celalibr"><img src="https://img.shields.io/badge/Hugging_Face-202332?style=for-the-badge&amp;logo=huggingface&amp;logoColor=ff708e" alt="Hugging Face"></a>
+  <a href="https://celalibr.medium.com/"><img src="https://img.shields.io/badge/Medium-202332?style=for-the-badge&amp;logo=medium&amp;logoColor=ff708e" alt="Medium"></a>
 </p>
 
----
-
-# 👨‍💻 About Me
-
-<img width="35%" align="right" src="https://github.com/user-attachments/assets/46bfd91c-3b53-4429-abb4-0165a03b693c" />
-
-- 🎓 Information Technologies student at **UNEC**
-- 🤖 Focused on **Machine Learning, Deep Learning and Computer Vision**
-- 🧠 Building models with **PyTorch, Python and modern ML tools**
-- 🚀 Interested in **AI Engineering, ML Systems and LLM infrastructure**
-- 📚 Always learning new technologies and experimenting with ideas
-- ⚡ Turning complex ideas into real working models
-
----
-
-# 🌐 Socials:
-
-<p align="left">
-  <a href="https://www.instagram.com/celaalibr/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/celal-ibrahimli-b7a47227b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://celalibr.medium.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://huggingface.co/celalibr" target="_blank">
-    <img src="https://img.shields.io/badge/HuggingFace-FFCC4D?style=for-the-badge&logo=huggingface&logoColor=black" />
-  </a>
+<p align="center">
+  Final-year BSc student in Information Technologies · UNEC, Baku<br>
+  <strong>I study how robots decide when another look is worth the time.</strong>
 </p>
 
----
+## Selected Projects
 
-# 🧠 Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40"/>
+<p align="center">
+  <a href="https://github.com/celalthedon/observe-before-you-move"><img width="32.6%" src="./obym.svg" alt="Observe Before You Move — A robot learns when another depth view is worth the time it takes to turn and look. 3.55% faster on average. Simulation · vs. no extra look"></a>
+  <a href="https://github.com/celalthedon/aoe-az"><img width="32.6%" src="./aoe.svg" alt="AOE-AZ — I study how rubric evidence can help teachers find grading errors in written answers in Azerbaijani. 30,000 AZN research grant. UNEC · Project in progress"></a>
+  <a href="https://github.com/celalthedon/wildfire-intelligence-azerbaijan"><img width="32.6%" src="./wildfire.svg" alt="Wildfire Intelligence — I trained a U-Net to map fires in satellite images and kept entire fire events separate across data splits. 0.549 test Dice. 178 events · 3,556 samples"></a>
 </p>
 
----
-
-### Machine Learning & Deep Learning
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/>
+<p align="center">
+  <a href="https://github.com/celalthedon/handwritten-text-recognition"><img width="32.6%" src="./handwriting.svg" alt="Handwriting Recognition — I trained a recurrent model to read handwritten lines and compared its output with Microsoft TrOCR. Line-by-line recognition. CNN · BiLSTM · CTC"></a>
+  <a href="https://github.com/celalthedon/traffic-vehicle-counting-yolo-tracking"><img width="32.6%" src="./traffic.svg" alt="Vehicle Tracking — I tested two trackers on the same traffic video. Both counted 34 vehicles crossing the line. ByteTrack vs. BoT-SORT. YOLO11 · OpenCV"></a>
+  <a href="https://github.com/celalthedon/bank-marketing-imbalanced-ml"><img width="32.6%" src="./marketing.svg" alt="Bank Marketing — I tested how resampling and threshold selection affect predictions of term deposit subscriptions. 0.568 PR-AUC. XGBoost · SMOTE · SHAP"></a>
 </p>
 
----
+## Publications
 
-### Data Science & Visualization
+[**Observe Before You Move: Estimating the Net Time Benefit of an Optional Look in Robot Navigation**](https://doi.org/10.5281/zenodo.25011459)  
+Zenodo · 2026 · Working paper · [Code and data](https://github.com/celalthedon/observe-before-you-move)
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="40"/>
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40"/>
-</p>
-
----
-
-### AI / ML Tools
-
-<p>
-<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="40"/>
-<img src="https://avatars.githubusercontent.com/u/54469796?s=200&v=4" width="40"/>
-</p>
-
----
-
-### Dev Tools
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
-</p>
-
----
-
-### Deployment & Apps
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" width="40"/>
-<img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" width="40"/>
-</p>
-
-# 🔥 GitHub Activity
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/CelalIbrahimli/CelalIbrahimli/output/github-contribution-grid-snake-dark.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/CelalIbrahimli/CelalIbrahimli/output/github-contribution-grid-snake.svg"
-  />
-</picture>
-
----
-
-# 👀 Profile Views
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=CelalIbrahimli&label=Profile%20views&color=84cc16&style=for-the-badge" alt="profile views" />
-</p>
-
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient" />
+[**Beyond Accuracy: Handling Extreme Class Imbalance in Real-World Marketing Conversion Prediction**](https://doi.org/10.20944/preprints202610.0579.v1)  
+Preprints.org · 2026 · Preprint · [Code](https://github.com/celalthedon/bank-marketing-imbalanced-ml)
