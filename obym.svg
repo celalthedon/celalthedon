@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="214" viewBox="0 0 340 214" role="img" aria-labelledby="title desc">
+  <title id="title">Observe Before You Move</title>
+  <desc id="desc">A robot learns when another depth view is worth the time it takes to turn and look. 3.55% faster on average. Simulation · vs. no extra look</desc>
+  <rect width="340" height="214" rx="9" fill="#202332"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f2f4fa">
+    <text x="18" y="33" font-weight="bold" font-size="22" fill="#ff708e">Observe Before You Move</text>
+    <g font-size="18">
+      <text x="18" y="64">A robot learns when another</text>
+      <text x="18" y="86">depth view is worth the time</text>
+      <text x="18" y="108">it takes to turn and look.</text>
+    </g>
+    <path d="M18 148H322" stroke="#3b4053"/>
+    <text x="18" y="174" font-weight="bold" font-size="18">3.55% faster on average</text>
+    <circle cx="23" cy="195" r="5" fill="#80baff"/>
+    <text x="36" y="200" font-size="16" fill="#c6cee0">Simulation · vs. no extra look</text>
+  </g>
+</svg>
